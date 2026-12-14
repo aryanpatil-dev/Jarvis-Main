@@ -58,7 +58,7 @@ cd Jarvis-Main/showcase/tauri
 4. It points, draws or clicks
 ```
 
-- Holds `Ctrl + Alt` to talk, reads your second brain, answers out loud, and points, draws, or clicks on screen.
+<p align="center"><img src="docs/art/jarvis-shows-you-how.gif" width="49%" alt="Jarvis rings the button to click"> <img src="docs/art/jarvis-explains.gif" width="49%" alt="Jarvis sketches an answer on screen"></p>
 
 ## Second brain
 
