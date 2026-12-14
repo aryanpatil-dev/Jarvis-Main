@@ -14,7 +14,7 @@
 <img alt="License" src="https://img.shields.io/badge/license-AGPL--3.0-0969da?style=flat-square">
 </p>
 
-<p>⭐ Star it · <a href="https://www.skool.com/erictech">Join the community →</a></p>
+<p>⭐ <a href="https://github.com/aryanpatil-dev/Jarvis-Main">Star it</a> · <a href="https://github.com/aryanpatil-dev/Jarvis-Main/releases/latest">Latest release →</a></p>
 
 <p>🎤 DevFest Vancouver 2026 talk: <a href="slides/Gemini%20Live%20Agents.pdf"><strong>Gemini Live Agents slides (PDF)</strong></a> · <a href="slides/">deck folder</a></p>
 
@@ -40,7 +40,7 @@ Build from source instead:
 
 ```bash
 git clone https://github.com/aryanpatil-dev/Jarvis-Main.git
-cd jarvis/showcase/tauri
+cd Jarvis-Main/showcase/tauri
 (cd sidecar && npm ci && npm test)
 ./build.sh
 ```
@@ -58,7 +58,7 @@ cd jarvis/showcase/tauri
 4. It points, draws or clicks
 ```
 
-<p align="center"><img src="docs/art/jarvis-shows-you-how.gif" width="49%" alt="Jarvis rings the button to click"> <img src="docs/art/jarvis-explains.gif" width="49%" alt="Jarvis sketches an answer on screen"></p>
+- Holds `Ctrl + Alt` to talk, reads your second brain, answers out loud, and points, draws, or clicks on screen.
 
 ## Second brain
 
@@ -138,6 +138,7 @@ Risky things start off. Defaults:
 - Based on [Roamies](https://github.com/KenKaiii/Roamies) by Ken Kai
 - Agent: Ken Kai's [gg-framework](https://github.com/KenKaiii/gg-framework)
 - Modified by Eric Tech, 2026-11-22: renamed, second brain, updater off
+- Customized by Aryan Patil: gold/solar LED theme, Dense Orbital 3D core, `Program Files` Windows installer
 - License: [AGPL-3.0](LICENSE). Share source if you ship changes
 - Other licenses: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
 
