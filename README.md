@@ -27,13 +27,13 @@
 macOS and Linux:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/aryanpatil-dev/Jarvis-Main/main/get.sh | bash
+curl -fsSL https://raw.githubusercontent.com/aryanpatil-dev/Jarvis-Main/master/get.sh | bash
 ```
 
 Windows (PowerShell):
 
 ```powershell
-curl.exe -fsSL https://raw.githubusercontent.com/aryanpatil-dev/Jarvis-Main/main/get.ps1 | powershell -NoProfile -ExecutionPolicy Bypass -Command -
+curl.exe -fsSL https://raw.githubusercontent.com/aryanpatil-dev/Jarvis-Main/master/get.ps1 | powershell -NoProfile -ExecutionPolicy Bypass -Command -
 ```
 
 Build from source instead:
